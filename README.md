@@ -10,6 +10,9 @@
   </p>
 
   <p>
+    <a href="https://github.com/Arthur-jonathan/parkflow-android/releases/download/v1.0.0/ParkFlow-v1.0.apk">
+      <img src="https://img.shields.io/badge/%E2%AC%87_Baixar_APK_Android_(v1.0)-38bdf8?style=for-the-badge&logo=android&logoColor=09131f" alt="Baixar APK ParkFlow" />
+    </a>
     <a href="https://arthur-jonathan.github.io/demos/parkflow.html">
       <img src="https://img.shields.io/badge/Testar_App_no_Navegador-131a29?style=for-the-badge&logo=googlechrome&logoColor=c1f17b" alt="Demo ParkFlow" />
     </a>
@@ -44,13 +47,20 @@ app/src/main/java/br/fatecgru/gesto_de_estacionamento/
 ├── HistoricoActivity.java                # Auditoria de tickets
 ├── ConfiguracaoImpressoraActivity.java   # Pareamento Bluetooth e endpoint da API
 └── data/
-    ├── RetrofitClient.java               # Cliente HTTP configurável
+    ├── RetrofitClient.java               # Cliente HTTP configurável + modo autônomo local
     ├── TicketApi.java                    # Interface de contratos REST
     ├── Ticket.java / TicketDTO.java      # Modelos de domínio e serialização Gson
     └── Vaga.java
 ```
 
-## Como Executar
+## Instalar Direto no Celular Android (`.APK`)
+
+Você pode baixar e instalar o aplicativo real assinado diretamente no seu dispositivo Android (7.0+) — **sem precisar subir o servidor Spring Boot**, pois o APK conta com um **modo autônomo local inteligente** em `RetrofitClient.java` que entra em ação automaticamente quando não há servidor ativo na rede Wi-Fi:
+
+1. Baixe **[ParkFlow-v1.0.apk](https://github.com/Arthur-jonathan/parkflow-android/releases/download/v1.0.0/ParkFlow-v1.0.apk)** na aba **[Releases](https://github.com/Arthur-jonathan/parkflow-android/releases/tag/v1.0.0)**.
+2. Abra o arquivo no celular e toque em **Instalar** (se o Play Protect alertar sobre app independente fora da Play Store, toque em *Mais detalhes → Instalar assim mesmo*).
+
+## Como Executar pelo Android Studio
 
 1. Suba o servidor **[parkflow-api](https://github.com/Arthur-jonathan/parkflow-api)** na sua rede local.
 2. Abra este projeto no **Android Studio**, sincronize o Gradle e execute em um dispositivo físico (recomendado para testar Bluetooth) ou emulador.
