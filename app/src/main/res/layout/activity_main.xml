@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <!-- Ícone decorativo (Usando o ícone do próprio app) -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@mipmap/ic_launcher_round"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="Logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gestão de Estacionamento"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorPrimary"
+        android:textAlignment="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvContadorVeiculos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Carros registrados na API: 0"
+        android:textSize="14sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginBottom="40dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEntrada"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Registrar Entrada"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaida"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Registrar Saída"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnHistorico"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Histórico e Status"
+        android:textSize="16sp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConfigurarIP"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Configurar IP (Servidor)"
+        android:textSize="16sp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConfigurarImpressora"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Configurar Impressora"
+        android:textSize="16sp"
+        style="@style/Widget.MaterialComponents.Button.TextButton"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

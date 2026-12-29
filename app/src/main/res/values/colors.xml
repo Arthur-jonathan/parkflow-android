@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#22C55E</color> <!-- Verde Claro (Estilo Android Padrão Ícone) -->
+    <color name="primary_variant">#166534</color> <!-- Verde Escuro -->
+    <color name="on_primary">#FFFFFF</color> <!-- Branco -->
+    <color name="secondary">#334155</color> <!-- Cinza Azulado Escuro -->
+    <color name="secondary_variant">#0F172A</color> <!-- Quase Preto -->
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="background">#F8FAFC</color> <!-- Branco Suave -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

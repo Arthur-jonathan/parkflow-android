@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Gestão_de_estacionamento</string>
+    <string name="impressora_selecionada_format">Impressora Selecionada:\n%s</string>
+</resources>
